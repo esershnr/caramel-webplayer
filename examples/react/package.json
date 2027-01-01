@@ -17,7 +17,7 @@
     "@esershnr/caramel-skin": "workspace:*",
     "@esershnr/caramel-skip-segments": "workspace:*",
     "@esershnr/caramel-theme": "workspace:*",
-    "@videojs/html": "10.1.0",
+    "@videojs/html": "10.10.0",
     "react": "^19.3.1",
     "react-dom": "^19.3.1"
   },
