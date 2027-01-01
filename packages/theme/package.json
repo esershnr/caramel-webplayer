@@ -60,8 +60,8 @@
     "prepublishOnly": "pnpm run build"
   },
   "dependencies": {
-    "@fontsource-variable/montserrat": "^5.3.0",
-    "@fontsource-variable/quicksand": "^5.3.0"
+    "@fontsource-variable/montserrat": "^5.3.1",
+    "@fontsource-variable/quicksand": "^5.3.1"
   },
   "devDependencies": {
     "typescript": "^5.9.0",

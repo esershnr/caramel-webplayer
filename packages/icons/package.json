@@ -68,8 +68,8 @@
     "prepublishOnly": "pnpm run build"
   },
   "dependencies": {
-    "lucide": "^1.59.0",
-    "morphicons": "^2.0.0"
+    "lucide": "^1.96.0",
+    "morphicons": "^2.0.2"
   },
   "peerDependencies": {
     "react": ">=19",
